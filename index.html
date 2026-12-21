@@ -6,6 +6,19 @@
 <meta name="theme-color" content="#073b70">
 <meta name="description" content="CEPO Campus – nezávislý projekt pro bezpečnější a spravedlivější školní prostředí.">
 <link rel="icon" type="image/png" href="cepo-campus.png">
+<link rel="apple-touch-icon" href="cepo-campus.png">
+<link rel="canonical" href="https://cepocampus.cz/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="CEPO Campus">
+<meta property="og:url" content="https://cepocampus.cz/">
+<meta property="og:title" content="CEPO Campus — Škola, kde se nikdo nemusí bát">
+<meta property="og:description" content="Nezávislý projekt pro bezpečnější a spravedlivější školní prostředí.">
+<meta property="og:image" content="https://cepocampus.cz/nahled.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CEPO Campus: Škola, kde se nikdo nemusí bát.">
+<meta name="twitter:card" content="summary_large_image">
 <title>CEPO Campus — Škola, kde se nikdo nemusí bát</title>
 <style>
 :root{--blue:#073b70;--navy:#10263b;--muted:#647383;--line:#dce4ec;--paper:#f6f7f5;--soft:#eaf1f8;--white:#fff;--r:24px;--wide:1248px}
@@ -29,7 +42,7 @@ dialog{border:none;border-radius:22px;padding:30px;max-width:min(600px,calc(100%
 .hero-media{min-height:545px;overflow:visible;position:relative;background:radial-gradient(ellipse at 57% 50%,#e6eff9 0%,#f2f7fc 52%,transparent 73%);display:flex;align-items:center;justify-content:center}
 .hero-photo{position:absolute;inset:30px 34px 46px 36px;border-radius:68px 68px 68px 22px;overflow:hidden;background:var(--blue)}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:58% center}
-.hero-caption{bottom:16px;right:19px}
+.hero-caption{top:20px;right:44px;bottom:auto}
 .floating-card{position:absolute;display:flex;align-items:center;gap:13px;border-radius:100px;padding:13px 22px 13px 13px;box-shadow:0 12px 35px #0e345c20;max-width:90%;z-index:2;transition:transform .2s,box-shadow .2s}
 .floating-card:hover{transform:translateY(-3px);box-shadow:0 14px 40px #0e345c30}
 .floating-card small{font-size:11px;letter-spacing:.06em;font-weight:650;display:block;text-transform:uppercase;line-height:1.45}
@@ -109,6 +122,8 @@ dialog{border:none;border-radius:22px;padding:30px;max-width:min(600px,calc(100%
 .footer{padding:44px 0 25px;border:0}
 @media(max-width:1020px){.project .intro-grid{gap:40px}.project-grid{gap:15px}.project-flow{padding:26px 24px 15px}.join .choices{padding:14px 20px}.join .choice{gap:11px;padding:18px 4px}.choice strong{font-size:19px}.choice small{font-size:14px}.faq-grid{gap:20px}.faq-intro{padding:25px}}
 @media(max-width:760px){.project,.connect,.stories{padding:66px 0}.project .intro-grid{gap:21px}.project-grid{grid-template-columns:1fr;gap:12px;margin-top:25px}.project-visual{min-height:350px;border-radius:25px}.project-quote{left:15px;bottom:22px;padding:18px;max-width:230px}.project-quote strong{font-size:21px}.project-flow{padding:24px 20px 17px;border-radius:25px}.flow-step{gap:12px;grid-template-columns:41px 1fr;padding-bottom:22px}.step-point{width:41px;height:41px}.flow-step:not(:last-child)::after{left:20px;top:41px;height:calc(100% - 41px)}.flow-step h3{font-size:20px}.flow-step p{font-size:15px}.stories .section-head,.connect-head{margin-bottom:25px}.story{border-radius:24px}.story-body{padding:22px}.video-shell{aspect-ratio:16/9}.join{border-radius:25px}.join-layout{grid-template-columns:1fr}.join-photo{min-height:310px}.join-photo-copy{left:23px;right:23px;bottom:36px}.join .choices{padding:5px 19px}.join .choice{padding:19px 0;grid-template-columns:42px 1fr 27px;gap:10px}.choice-icon{width:42px;height:42px;border-radius:13px;font-size:25px}.code-icon{font-size:17px}.choice strong{font-size:17px}.choice small{font-size:14px}.choice-toggle{height:27px;width:27px;font-size:19px}.join-form{margin:12px;border-radius:17px;grid-template-columns:1fr}.join-footer{padding:16px 19px}.faq-section{padding:60px 0}.faq-grid{grid-template-columns:1fr}.faq-intro{min-height:222px;border-radius:25px;padding:25px}.faq-graphic{font-size:170px;right:10px;bottom:-38px}.faq-graphic span+span{font-size:120px}.faqs{border-radius:25px;padding:4px 20px}.faqs summary{padding:20px 0;font-size:16px}.faqs details p{padding-right:7px}}
+.stories-note{margin-top:22px;font-size:14px}
+.foot-mail{color:var(--blue);font-weight:600;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -126,15 +141,15 @@ dialog{border:none;border-radius:22px;padding:30px;max-width:min(600px,calc(100%
 <div class="intro-grid"><div><div class="section-label">Proč CEPO Campus vzniká</div><h2>Vyslechnout.<br>Porozumět. Jednat.</h2></div><div><p>Občas nestačí problém pojmenovat. Důležité je vědět, co se stane dál, kdo pomůže a zda se situace opravdu změnila.</p><p>Navrhujeme nový způsob spolupráce mezi rodinou, školou a odborníky. Chrání děti i pedagogy a staví na ověřování skutečností, nikoli na předčasných soudech.</p></div></div>
 <div class="project-grid">
 <div class="project-visual"><img src="listening.jpg" alt="Pedagožka naslouchá dítěti ve školní třídě" loading="lazy"><div class="project-quote"><span class="quote-symbol" aria-hidden="true">“</span><strong>Každý si zaslouží být vyslechnut.</strong></div><span class="image-note">Ilustrační fotografie</span></div>
-<div class="project-flow"><div class="flow-label">Jak by CEPO mělo pomáhat</div>
+<div class="project-flow"><div class="flow-label">Jak by měl CEPO Campus pomáhat</div>
 <article class="flow-step"><span class="step-point" aria-hidden="true">01</span><div><h3>Ozvat se včas</h3><p>Bezpečný prostor pro obavy, zkušenosti a podněty.</p></div></article>
 <article class="flow-step"><span class="step-point" aria-hidden="true">02</span><div><h3>Vyslechnout obě strany</h3><p>Věcný přístup, právo na vyjádření a ověřování skutečností.</p></div></article>
 <article class="flow-step"><span class="step-point" aria-hidden="true">03</span><div><h3>Hledat funkční řešení</h3><p>Podporovat spolupráci a sledovat, zda přijaté kroky pomáhají.</p></div></article>
 </div></div></div></section>
 <section class="section stories" id="pribehy"><div class="shell"><div class="section-head"><div><div class="section-label">Pohled očima dětí</div><h2>Ne každý boj<br>je vidět.</h2></div><p>Dva ilustrační příběhy o situacích, které mohou děti ve škole zažívat.</p></div><div class="video-grid">
-<article class="story"><div class="video-shell"><video controls preload="none" playsinline poster="kuba.jpg" aria-label="Modrý sešit"><source src="kuba.mp4" type="video/mp4"></video><button class="play" aria-label="Přehrát Modrý sešit"><span>▶</span></button></div><div class="story-body"><div class="category">Šikana ve třídě</div><h3>Modrý sešit</h3><p>Když se z nevinné přezdívky stane něco, kvůli čemu se dítě bojí chodit do školy.</p></div></article>
-<article class="story"><div class="video-shell"><video controls preload="none" playsinline poster="dan.jpg" aria-label="Uvnitř pořád běžím"><source src="dan.mp4" type="video/mp4"></video><button class="play" aria-label="Přehrát Uvnitř pořád běžím"><span>▶</span></button></div><div class="story-body"><div class="category">ADHD ve škole</div><h3>Uvnitř pořád běžím</h3><p>To, co dospělí vnímají jako nepozornost, může být úplně jiná zkušenost dítěte.</p></div></article>
-</div></div></section>
+<article class="story"><div class="video-shell"><video controls preload="none" playsinline poster="kuba.jpg" aria-label="Modrý sešit"><source src="kuba.mp4" type="video/mp4"><track kind="captions" src="kuba.vtt" srclang="cs" label="Čeština"></video><button class="play" aria-label="Přehrát Modrý sešit"><span>▶</span></button></div><div class="story-body"><div class="category">Šikana ve třídě</div><h3>Modrý sešit</h3><p>Když se z nevinné přezdívky stane něco, kvůli čemu se dítě bojí chodit do školy.</p></div></article>
+<article class="story"><div class="video-shell"><video controls preload="none" playsinline poster="dan.jpg" aria-label="Uvnitř pořád běžím"><source src="dan.mp4" type="video/mp4"><track kind="captions" src="dan.vtt" srclang="cs" label="Čeština"></video><button class="play" aria-label="Přehrát Uvnitř pořád běžím"><span>▶</span></button></div><div class="story-body"><div class="category">ADHD ve škole</div><h3>Uvnitř pořád běžím</h3><p>To, co dospělí vnímají jako nepozornost, může být úplně jiná zkušenost dítěte.</p></div></article>
+</div><p class="stories-note">Příběhy jsou smyšlené a filmy vznikly s pomocí AI.</p></div></section>
 <section class="section connect" id="zapojeni"><div class="shell"><div class="section-head connect-head"><div><div class="section-label">Spolupráce</div><h2>Pomozte nám dostat<br>změnu do škol.</h2></div><p>CEPO Campus ještě vzniká. Hledáme lidi, kteří nám pomohou přetavit dobrý nápad v užitečný systém.</p></div>
 <div class="join"><div class="join-layout"><div class="join-photo"><img src="collaboration.jpg" alt="Dospělí spolupracují u stolu ve škole" loading="lazy"><div class="join-photo-copy"><span>Společná cesta</span><strong>Každý může přispět jinak.</strong></div><span class="image-note">Ilustrační fotografie</span></div>
 <div class="choices" aria-label="Možnosti zapojení">
@@ -143,7 +158,7 @@ dialog{border:none;border-radius:22px;padding:30px;max-width:min(600px,calc(100%
 <button class="choice" type="button" data-kind="instituce" aria-pressed="false" aria-controls="join-form"><span class="choice-icon" aria-hidden="true">◎</span><span class="choice-text"><strong>Propojit nás s institucemi</strong><small>Otevřete odbornou diskusi s ministerstvem, inspekcí nebo partnery.</small></span><span class="choice-toggle" aria-hidden="true">+</span></button>
 <button class="choice" type="button" data-kind="odbornost" aria-pressed="false" aria-controls="join-form"><span class="choice-icon" aria-hidden="true">♡</span><span class="choice-text"><strong>Přispět zkušenostmi</strong><small>Rodiče, psychologové, právníci a další odborníci na školní prostředí.</small></span><span class="choice-toggle" aria-hidden="true">+</span></button>
 </div></div>
-<form id="join-form" class="join-form" hidden><div><div class="section-label" style="color:var(--blue)">Váš zájem o spolupráci</div><h3 id="join-title"></h3><p id="join-description"></p></div><div><label for="message">Jak byste mohli pomoci? (nepovinné)</label><textarea id="message" maxlength="1600" placeholder="Napište stručně, co byste chtěli nabídnout."></textarea><p class="hint">Zatím pouze připravíme text ke zkopírování. Neuvádějte jména dětí, citlivé údaje ani konkrétní případy.</p><button class="button" type="submit">Připravit nabídku</button></div></form>
+<form id="join-form" class="join-form" hidden><div><div class="section-label" style="color:var(--blue)">Váš zájem o spolupráci</div><h3 id="join-title"></h3><p id="join-description"></p></div><div><label for="message">Jak byste mohli pomoci? (nepovinné)</label><textarea id="message" maxlength="1600" placeholder="Napište stručně, co byste chtěli nabídnout."></textarea><p class="hint">Připravíme zprávu, kterou nám pošlete ze svého e-mailu. Neuvádějte jména dětí, citlivé údaje ani konkrétní případy.</p><button class="button" type="submit">Připravit nabídku</button></div></form>
 <div class="join-footer"><span>Vývojová fáze · Nejde o přihlášení do již běžící pilotní školy.</span><a href="#otazky">Více o projektu</a></div>
 </div></div></section>
 <section class="section faq-section" id="otazky"><div class="shell faq-grid"><div class="faq-intro"><div class="section-label">Časté otázky</div><h2>Co vás možná zajímá.</h2><p class="intro">O tom, kde se projekt nachází a jaký má smysl.</p><div class="faq-graphic" aria-hidden="true"><span>?</span><span>?</span></div></div><div class="faqs">
@@ -154,8 +169,8 @@ dialog{border:none;border-radius:22px;padding:30px;max-width:min(600px,calc(100%
 <details><summary>Jak se může zapojit naše škola?</summary><p>Chceme spolupracovat se školami na návrhu a budoucím pilotním ověření. V části Spolupráce si můžete připravit nezávaznou nabídku zapojení.</p></details>
 </div></div></section>
 </main>
-<footer class="footer"><div class="shell"><div class="foot-top"><div class="foot-brand"><a class="logo" href="#uvod" aria-label="CEPO Campus"><img src="campus-book.png" alt="CEPO Campus"></a><p>Centrální evidence profesní odpovědnosti<br>Nezávislý projekt ve vývoji.</p></div><nav aria-label="Navigace v patičce"><a href="#projekt">O projektu</a><a href="#pribehy">Příběhy</a><a href="#zapojeni">Spolupráce</a><a href="#otazky">Otázky</a></nav></div><div class="foot-bottom"><span>© CEPO Campus 2026</span><span>Škola, kde se nikdo nemusí bát.</span></div></div></footer>
-<dialog id="dialog"><h3>Vaše nabídka spolupráce</h3><p>Tento text můžete upravit a zkopírovat. Zatím se nikam neodesílá.</p><textarea id="draft" aria-label="Text nabídky"></textarea><div class="actions"><button type="button" class="button" id="copy">Kopírovat text</button><button type="button" class="button outline" id="close">Zavřít</button></div><div id="notice" role="status"></div></dialog>
+<footer class="footer"><div class="shell"><div class="foot-top"><div class="foot-brand"><a class="logo" href="#uvod" aria-label="CEPO Campus"><img src="campus-book.png" alt="CEPO Campus"></a><p>Centrální evidence profesní odpovědnosti<br>Nezávislý projekt ve vývoji.<br><a class="foot-mail" href="mailto:artejsem@gmail.com">artejsem@gmail.com</a></p></div><nav aria-label="Navigace v patičce"><a href="#projekt">O projektu</a><a href="#pribehy">Příběhy</a><a href="#zapojeni">Spolupráce</a><a href="#otazky">Otázky</a></nav></div><div class="foot-bottom"><span>© CEPO Campus 2026</span><span>Škola, kde se nikdo nemusí bát.</span></div></div></footer>
+<dialog id="dialog"><h3>Vaše nabídka spolupráce</h3><p>Text můžete upravit. Tlačítko otevře váš e-mail s připravenou zprávou, odešlete ji až tam. Případně text zkopírujte a pošlete na <a class="foot-mail" href="mailto:artejsem@gmail.com">artejsem@gmail.com</a>.</p><textarea id="draft" aria-label="Text nabídky"></textarea><div class="actions"><a class="button" id="send" href="mailto:artejsem@gmail.com">Odeslat e-mailem</a><button type="button" class="button outline" id="copy">Kopírovat text</button><button type="button" class="button outline" id="close">Zavřít</button></div><div id="notice" role="status"></div></dialog>
 <script>
 const menu=document.querySelector('.mobile-menu'),links=document.querySelector('.navlinks');
 menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.setAttribute('aria-label',open?'Zavřít navigaci':'Otevřít navigaci');menu.textContent=open?'×':'☰'});
@@ -166,6 +181,7 @@ const form=document.querySelector('#join-form'),buttons=[...document.querySelect
 buttons.forEach(b=>b.addEventListener('click',()=>{const same=role===b.dataset.kind;role=same?null:b.dataset.kind;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.kind===role)));form.hidden=!role;if(role){document.querySelector('#join-title').textContent=roles[role][0];document.querySelector('#join-description').textContent=roles[role][1];if(window.innerWidth<=760)form.scrollIntoView({block:'nearest',behavior:'smooth'})}}));
 const dialog=document.querySelector('#dialog'),draft=document.querySelector('#draft'),notice=document.querySelector('#notice');
 form.addEventListener('submit',e=>{e.preventDefault();if(!role)return;const message=document.querySelector('#message').value.trim();draft.value='Dobrý den,\n\nrád/a bych se zapojil/a do projektu CEPO Campus.\n\nOblast spolupráce: '+roles[role][0]+(message?'\n\n'+message:'')+'\n\nS pozdravem';notice.textContent='';dialog.showModal()});
+document.querySelector('#send').addEventListener('click',e=>{e.currentTarget.href='mailto:artejsem@gmail.com?subject='+encodeURIComponent('Spolupráce s CEPO Campus: '+roles[role][0])+'&body='+encodeURIComponent(draft.value.replace(/\r?\n/g,'\r\n'))});
 document.querySelector('#close').addEventListener('click',()=>dialog.close());document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(draft.value);notice.textContent='Text byl zkopírován.'}catch{draft.focus();draft.select();notice.textContent='Text můžete zkopírovat ručně.'}});
 </script>
 </body>
