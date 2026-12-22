@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CEPO Campus: Škola, kde se nikdo nemusí bát</title>
-<meta name="claude:search" content="Prezentační web projektu CEPO Campus o bezpečném a férovém školním prostředí. Na smyšleném příběhu žáka vysvětluje ve čtyřech krocích, jak může škola řešit problém, a obsahuje dva krátké filmy, časté otázky a formulář pro nabídku spolupráce. Modrá, světle modrá a žlutá, velké fotografie.">
-<meta name="theme-color" content="#d3e6f8">
+<meta name="claude:search" content="Prezentační web projektu CEPO Campus o bezpečném a férovém školním prostředí. Minimalistická jednostránka: velký nadpis, fotografie ze třídy, tři zásady, dva krátké filmy a kontaktní formulář. Bílá s jednou sytě modrou plochou.">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="CEPO Campus je nezávislý projekt pro bezpečnější a spravedlivější školní prostředí.">
 <link rel="icon" type="image/png" href="cepo-campus.png">
 <link rel="apple-touch-icon" href="cepo-campus.png">
@@ -25,291 +25,155 @@
 <style>
 @font-face{font-family:Figtree;src:url(figtree-latin-ext-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
 @font-face{font-family:Figtree;src:url(figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+:root{color-scheme:light;--blue:#003a70;--ink:#0b1f33;--text:#4a5c6d;--pad:clamp(20px,4.5vw,72px);--gap:clamp(88px,13vw,190px)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#fff;color:var(--text);font:400 18px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{color:var(--ink);font-weight:650;letter-spacing:-.04em;line-height:1}
+img,video{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:5px}
+:focus-visible{outline:3px solid #1672c9;outline-offset:4px;border-radius:4px}
+header{position:sticky;top:0;z-index:5;background:#fff;display:flex;justify-content:space-between;align-items:center;height:76px;padding-inline:var(--pad)}
+.logo{width:108px;height:54px;overflow:hidden}
+.logo img{width:138px;max-width:none;margin:-8px 0 0 -15px}
+nav{display:flex;gap:clamp(20px,3vw,40px)}
+nav a{color:var(--ink);font-weight:600;font-size:17px;text-decoration:none;padding:12px 0}
+nav a:hover{text-decoration:underline}
 
-/* Modrá = logo. Světle modrá = hlas dospělých. Žlutá = hlas dětí (Kubův svetr, Danova tužka). */
-:root{color-scheme:light;--blue:#003a70;--ink:#0d2438;--text:#3b5064;--sky:#d3e6f8;--sun:#ffd774;--line:#c5d3e0;--white:#fff;--gut:max(20px,calc((100vw - 1200px)/2))}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:var(--white);color:var(--text);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ol,ul,dl,dd,figure,blockquote,fieldset{margin:0;padding:0}
-ol,ul{list-style:none}
-h1,h2,h3{color:var(--ink);text-wrap:balance}
-h1{font-size:clamp(2.6rem,5.3vw,4.7rem);line-height:1.02;font-weight:800;letter-spacing:-.035em}
-h2{font-size:clamp(2rem,3.7vw,3.1rem);line-height:1.08;font-weight:750;letter-spacing:-.028em}
-h3{font-size:1.5rem;line-height:1.2;font-weight:700;letter-spacing:-.015em}
-img,video{display:block;max-width:100%;height:auto}
-a{color:var(--blue);text-underline-offset:4px}
-:focus-visible{outline:3px solid #1672c9;outline-offset:3px;border-radius:4px}
-.wrap{padding-inline:var(--gut)}
-.lead{font-size:clamp(1.1rem,1.5vw,1.28rem);max-width:34em}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:12px;top:12px;z-index:30;background:#fff;padding:12px 18px}
+.hero{padding:clamp(36px,5vw,76px) var(--pad) clamp(32px,4vw,56px)}
+h1{font-size:clamp(2.9rem,8.6vw,8.6rem);line-height:.96;letter-spacing:-.05em}
+h1{text-wrap:balance}
+h1 span{display:block}
+.hero p{max-width:25em;margin-top:clamp(22px,2.6vw,38px);font-size:clamp(1.15rem,1.6vw,1.45rem);line-height:1.45}
+.photo{height:min(56vw,82vh);min-height:300px;object-fit:cover;object-position:50% 32%}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border:2px solid var(--blue);border-radius:10px;background:var(--blue);color:#fff;font:650 1rem/1.2 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
-.btn:hover{background:#00274d}
-.btn.ghost{background:transparent;color:var(--blue)}
-.btn.ghost:hover{background:var(--blue);color:#fff}
-.row{display:flex;flex-wrap:wrap;gap:12px}
+.how{padding:var(--gap) var(--pad)}
+.how div{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px 48px;align-items:baseline}
+.how div+div{margin-top:clamp(36px,4.6vw,68px)}
+.how h2{font-size:clamp(2.6rem,7vw,6.8rem)}
+.how p,.is p{font-size:clamp(1.1rem,1.5vw,1.35rem);max-width:24em}
 
-header{position:sticky;top:0;z-index:20;background:var(--sky)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
-.logo{display:block;width:118px;height:59px;overflow:hidden}
-.logo img{width:150px;max-width:none;margin:-8px 0 0 -16px}
-nav{display:flex;align-items:center;gap:30px}
-nav a:not(.btn){color:var(--ink);font-weight:600;text-decoration:none;padding:10px 0}
-nav a:not(.btn):hover{text-decoration:underline}
-nav .btn{min-height:46px;padding:10px 20px}
-.menu{display:none}
-
-.hero{position:relative;background:var(--sky);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);min-height:min(680px,calc(100vh - 76px))}
-.hero-text{padding:clamp(32px,5vw,72px) 48px 130px var(--gut);align-self:center}
-.hero-text .lead{margin:24px 0 32px;color:#27405a}
-.hero figure{position:relative}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
-.page{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(44px,7vw,100px)}
-.credit{font-size:14px}
-
-.idea{padding-block:clamp(36px,5vw,64px) clamp(64px,8vw,110px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 72px}
-.idea p+p{margin-top:16px}
-
-.kuba-head{background:var(--blue);color:#d8e6f3;padding-block:clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:center}
-.kuba-head h2,.dan h2{color:#fff}
-.kuba-head p{margin-top:18px}
-.film{position:relative;aspect-ratio:16/9;background:#0b1d2f;border-radius:10px;overflow:hidden}
-.film video{width:100%;height:100%}
-.play{position:absolute;left:20px;top:20px;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 20px 10px 14px;border:0;border-radius:10px;background:var(--sun);color:var(--ink);font:700 1rem/1.2 Figtree,system-ui,sans-serif;cursor:pointer;transition:background .2s}
-.play:hover{background:#ffe6a6}
+.films{padding:0 var(--pad);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)}
+.film{position:relative;aspect-ratio:16/9;background:var(--ink);border-radius:6px;overflow:hidden}
+.film video{height:100%}
+.film video:not([controls]){object-fit:cover}
+.play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .play[hidden]{display:none}
-.play svg{width:24px;height:24px}
-.note{font-size:15px;margin-top:12px}
+.play svg{width:76px;height:76px;padding:24px 22px 24px 26px;border-radius:50%;background:#fff;color:var(--blue);transition:transform .25s}
+.play:hover svg{transform:scale(1.1)}
+.play:focus-visible{outline-offset:-6px}
+.films h3{font-size:clamp(1.4rem,2.1vw,2rem);letter-spacing:-.03em;margin:20px 0 6px}
+.small{font-size:15px}
+.films>.small{grid-column:1/-1}
 
-.steps{padding-block:clamp(48px,6vw,88px);display:grid;gap:clamp(48px,6vw,80px)}
-.steps li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:center}
-.steps img{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:10px}
-.steps h3{font-size:clamp(1.5rem,2.3vw,2rem)}
-.steps h3+p{margin:10px 0 22px}
-.say{width:fit-content;max-width:30em;padding:14px 20px 16px;border-radius:14px 14px 14px 3px;background:var(--sky);color:var(--ink);font-size:1.08rem;line-height:1.45}
-.say.kid{background:var(--sun)}
-.say+.say{margin-top:10px;margin-left:28px}
-.say b{display:block;font-size:14px;font-weight:650;margin-bottom:2px}
+.is{padding:var(--gap) var(--pad)}
+.is h2{font-size:clamp(2rem,4.6vw,4.4rem);line-height:1.06;max-width:17em;text-wrap:balance}
 
-.clear{background:var(--sky);padding-block:clamp(56px,7vw,100px)}
-.clear h2{max-width:16em}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:36px;border-radius:10px;overflow:hidden}
-.two>div{padding:clamp(24px,3.4vw,44px);background:#fff}
-.two>div+div{background:var(--blue);color:#d8e6f3}
-.two>div+div h3{color:#fff}
-.two li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:14px;margin-top:20px}
-.two svg{width:24px;height:24px;margin-top:2px}
-.two strong{color:var(--ink)}
-.two>div+div strong{color:#fff}
+.write{background:var(--blue);color:#d5e3f0;padding:clamp(64px,9vw,136px) var(--pad);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 64px}
+.write h2{color:#fff;font-size:clamp(2.9rem,7vw,6.8rem)}
+.write h2+p{margin-top:24px;max-width:22em;font-size:clamp(1.1rem,1.5vw,1.35rem)}
+label{display:block;color:#fff;font-weight:600}
+input,textarea{display:block;width:100%;margin-bottom:30px;padding:12px 0 14px;border:0;border-bottom:2px solid #8fb0cf;border-radius:0;background:transparent;color:#fff;font:400 1.2rem/1.45 Figtree,system-ui,sans-serif}
+textarea{min-height:124px;resize:vertical}
+input:focus,textarea:focus{outline:0;border-color:#fff;box-shadow:0 2px 0 #fff}
+[aria-invalid=true]{border-color:#ffb4a8}
+.trap{position:absolute;left:-9999px}
+.btn{min-height:58px;padding:14px 38px;border:0;border-radius:60px;background:#fff;color:var(--blue);font:650 1.1rem Figtree,system-ui,sans-serif;cursor:pointer;transition:background .2s}
+.btn:hover{background:#d5e6f6}
+.btn:disabled{background:#8fb0cf;cursor:progress}
+.write :focus-visible{outline-color:#fff}
+.msg{margin-top:18px;color:#fff;font-weight:600}
+.msg.bad{color:#ffc9c0}
+.msg:empty{display:none}
+.write form .small{margin-top:18px}
+.done h3{color:#fff;font-size:clamp(1.8rem,3vw,2.8rem);margin-bottom:14px}
 
-.dan{background:#0b2741;color:#d8e6f3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px 64px;align-items:center;padding-block:clamp(56px,7vw,104px)}
-.dan p{margin-top:18px}
+footer{padding:clamp(40px,5vw,72px) var(--pad) 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px 60px}
+footer strong{display:block;color:var(--ink);font-size:clamp(1.25rem,1.9vw,1.7rem);font-weight:650;letter-spacing:-.02em;line-height:1.35}
+footer strong a{white-space:nowrap}
 
-.join{padding-block:clamp(56px,7vw,104px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:36px 64px;align-items:start}
-.join .lead{margin-top:18px}
-.join img{border-radius:10px;margin-top:28px;aspect-ratio:4/3;object-fit:cover;width:100%}
-fieldset{border:0}
-legend,.lab{display:block;padding:0;font-weight:700;color:var(--ink);font-size:1.12rem;margin-bottom:12px}
-.role{display:grid;grid-template-columns:24px minmax(0,1fr);gap:14px;padding:16px 18px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;margin-bottom:10px;transition:border-color .2s,background .2s}
-.role:hover{border-color:var(--blue)}
-.role:has(:checked){border-color:var(--blue);background:var(--sky)}
-.role:has(:focus-visible){outline:3px solid #1672c9;outline-offset:2px}
-.role input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--blue);outline:0}
-.role b{display:block;color:var(--ink)}
-.role span span{font-size:16px;line-height:1.45;display:block}
-textarea{width:100%;min-height:130px;padding:14px 16px;border:1.5px solid #8296a8;border-radius:10px;background:#fff;color:var(--ink);font:400 1rem/1.5 Figtree,system-ui,sans-serif;resize:vertical}
-.join form>.lab{margin-top:26px}
-.hint{font-size:15px;margin:8px 0 20px}
-.row~.hint{margin-top:18px}
-.err{color:#a3231a;font-weight:650;margin-bottom:12px}
-.err:empty,.ok:empty{display:none}
-.ok{margin-top:14px;color:var(--blue);font-weight:650}
-
-.faq{padding-block:0 clamp(56px,7vw,104px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:24px 64px}
-details{border-top:1.5px solid var(--line)}
-details:last-child{border-bottom:1.5px solid var(--line)}
-summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-weight:650;font-size:1.1rem;color:var(--ink);cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary svg{width:22px;height:22px;flex:none;transition:transform .2s;color:var(--blue)}
-[open] summary svg{transform:rotate(180deg)}
-details p{padding:0 42px 22px 0}
-
-.help{background:var(--sun);color:var(--ink);padding-block:clamp(48px,6vw,80px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px 64px;align-items:center}
-.help p{margin-top:14px}
-.lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.lines a{display:inline-block;color:var(--ink);font-size:clamp(1.7rem,2.9vw,2.5rem);font-weight:800;letter-spacing:-.02em;line-height:1.3;text-decoration-thickness:3px;white-space:nowrap}
-.lines dt{font-weight:700}
-
-footer{background:var(--blue);color:#d8e6f3;padding-block:44px}
-footer a{color:#fff}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 60px}
-.foot strong{color:#fff;font-size:1.15rem}
-.foot ul{display:flex;flex-wrap:wrap;gap:4px 26px}
-.foot li a{display:inline-block;padding:10px 0}
-
-@media(max-width:860px){
-.hero,.idea,.kuba-head,.steps li,.two,.dan,.join,.faq,.help{grid-template-columns:minmax(0,1fr)}
-.menu{display:inline-flex;min-height:46px;padding:10px 18px}
-nav{display:none;position:absolute;left:0;right:0;top:76px;flex-direction:column;align-items:stretch;gap:0;background:var(--sky);padding:4px 20px 24px;box-shadow:0 14px 20px #0d243824}
-nav.open{display:flex}
-nav a:not(.btn){padding:14px 0;font-size:1.1rem}
-nav .btn{margin-top:10px}
-.hero{min-height:0}
-.hero-text{padding:28px 20px 32px}
-.hero figure{aspect-ratio:5/4}
-.steps li{gap:20px}
-}
-@media(max-width:480px){.lines{grid-template-columns:minmax(0,1fr);gap:18px}.hero .btn{width:100%}.say+.say{margin-left:14px}}
+@media(max-width:760px){.how div,.films,.write{grid-template-columns:minmax(0,1fr)}.how div+div{margin-top:44px}.films{gap:40px}h1{font-size:13.4vw}h1 span{display:inline}.photo{height:92vw}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+.photo{animation:open linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+@keyframes open{from{clip-path:inset(0 var(--pad) round 6px)}to{clip-path:inset(0 0 round 0)}}}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<a class="skip" href="#obsah">Přejít na obsah</a>
-<header><div class="wrap bar">
-<a class="logo" href="#obsah" aria-label="CEPO Campus, úvod"><img src="campus-book.png" width="600" height="300" alt=""></a>
-<button class="btn ghost menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Hlavní navigace"><a href="#pribeh">Jak to má fungovat</a><a href="#projekt">O projektu</a><a href="#otazky">Otázky</a><a href="#pomoc">Potřebuji pomoc</a><a class="btn" href="#zapojeni">Zapojit se</a></nav>
-</div></header>
-
-<main id="obsah">
+<header>
+<a class="logo" href="#uvod" aria-label="CEPO Campus, úvod"><img src="campus-book.png" width="600" height="300" alt=""></a>
+<nav aria-label="Hlavní navigace"><a href="#filmy">Filmy</a><a href="#napiste">Napsat nám</a></nav>
+</header>
+<main id="uvod">
 <section class="hero">
-<div class="hero-text">
-<h1>Škola, kde se nikdo nemusí bát</h1>
-<p class="lead">CEPO Campus je nezávislý projekt, který hledá lepší cestu, jak ve školách včas a férově řešit problémy. Pro děti, rodiče i pedagogy.</p>
-<div class="row"><a class="btn" href="#pribeh">Jak to má fungovat</a><a class="btn ghost" href="#zapojeni">Chci se zapojit</a></div>
-</div>
-<figure><img src="hero-corrected.jpg" width="1536" height="1024" alt="Chlapec sedí ve školní lavici a dívá se z okna, ostatní děti sledují učitelku" fetchpriority="high"></figure>
-<svg class="page" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100V34C210 2 520 4 662 84 800 4 1180 2 1440 34V100Z" fill="#fff"/></svg>
+<h1><span>Škola, kde se </span><span>nikdo nemusí bát</span></h1>
+<p>CEPO Campus je nezávislý projekt. Hledáme férovou cestu, jak ve školách řešit problémy včas.</p>
+</section>
+<img class="photo" src="hero-corrected.jpg" width="1536" height="1024" alt="Chlapec sedí ve školní lavici a dívá se z okna" fetchpriority="high">
+
+<section class="how">
+<div><h2>Vyslechnout</h2><p>Dítě má komu říct, co se děje. Svůj pohled popíše i druhá strana.</p></div>
+<div><h2>Porozumět</h2><p>Ověří se, co se opravdu stalo. Podnět není důkaz viny.</p></div>
+<div><h2>Jednat</h2><p>Domluví se další kroky a po čase se zjistí, jestli pomohly.</p></div>
 </section>
 
-<section class="wrap idea">
-<h2>Vyslechnout. Porozumět. Jednat.</h2>
-<div><p class="lead">Občas nestačí problém pojmenovat. Důležité je vědět, co se stane dál, kdo pomůže a zda se situace opravdu změnila.</p><p>Navrhujeme nový způsob spolupráce mezi rodinou, školou a odborníky. Chrání děti i pedagogy a staví na ověřování skutečností, ne na předčasných soudech.</p></div>
+<section class="films" id="filmy" aria-label="Filmy">
+<article><div class="film"><video controls preload="none" playsinline poster="film-kuba.jpg" aria-label="Film Modrý sešit"><source src="kuba.mp4" type="video/mp4"><track kind="captions" src="kuba.vtt" srclang="cs" label="Čeština"></video></div><h3>Modrý sešit</h3><p>Kuba, 10 let. O přezdívce, která přestala být vtipná.</p></article>
+<article><div class="film"><video controls preload="none" playsinline poster="film-dan.jpg" aria-label="Film Uvnitř pořád běžím"><source src="dan.mp4" type="video/mp4"><track kind="captions" src="dan.vtt" srclang="cs" label="Čeština"></video></div><h3>Uvnitř pořád běžím</h3><p>Dan, 9 let. O tom, jaké je mít ve třídě ADHD.</p></article>
+<p class="small">Příběhy jsou smyšlené a filmy vznikly s pomocí AI.</p>
 </section>
 
-<section id="pribeh">
-<div class="wrap kuba-head">
-<div><h2>Co se stane, když se Kuba ozve</h2><p class="lead">Kubovi je deset. Spolužáci mu schovávají sešit a říkají mu kosmonaut. Přezdívka přitom vznikla při hodině, od učitele.</p><p>Na jeho příběhu ukazujeme, jak by podle nás mělo řešení ve škole vypadat.</p></div>
-<div><div class="film"><video controls preload="none" playsinline poster="kuba.jpg" aria-label="Film Modrý sešit"><source src="kuba.mp4" type="video/mp4"><track kind="captions" src="kuba.vtt" srclang="cs" label="Čeština"></video><button class="play" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Přehrát Modrý sešit, 3 min</button></div>
-<p class="note">Příběh je smyšlený a film vznikl s pomocí AI.</p></div>
-</div>
-<ol class="wrap steps">
-<li><img src="krok-1.jpg" width="960" height="480" loading="lazy" alt="Kuba se vážně dívá na mámu"><div><h3>Někdo se ozve včas</h3><p>Kuba to řekne doma. Potřebuje vědět, že tím nic nezhorší.</p>
-<blockquote class="say kid"><b>Kuba</b>„Mami, když ti to řeknu, nebudeš to řešit před celou třídou?“</blockquote>
-<blockquote class="say"><b>Máma</b>„Před třídou ne. Děkuju, že mi to říkáš. Co by ti zítra pomohlo?“</blockquote></div></li>
-<li><img src="krok-2.jpg" width="960" height="480" loading="lazy" alt="Školní psycholožka stojí ve dveřích třídy"><div><h3>Dítě má hned oporu</h3><p>Na nic se nečeká. Škola posílí dohled o přestávkách a Kuba ví, za kým může jít.</p>
-<blockquote class="say"><b>Školní psycholožka</b>„Kubo, o přestávce mě najdeš v poradně. Když tam nebudu, můžeš jít za paní ředitelkou.“</blockquote></div></li>
-<li><img src="krok-3.jpg" width="960" height="480" loading="lazy" alt="Učitel mluví s ředitelkou v její kanceláři"><div><h3>Vyslechnou se všechny strany</h3><p>Ředitelka mluví s dětmi jednotlivě a ptá se i učitele. Podnět není důkaz viny.</p>
-<blockquote class="say"><b>Učitel</b>„Řekl jsem mu kosmonaute. Smál se taky. Myslel jsem, že mu to nevadí.“</blockquote></div></li>
-<li><img src="krok-4.jpg" width="960" height="480" loading="lazy" alt="Kuba kreslí do sešitu a spolužačka Eliška se dívá"><div><h3>Ověří se, jestli to pomohlo</h3><p>Učitel přestane přezdívku používat. Za týden se škola ptá znovu a podle odpovědi pokračuje.</p>
-<blockquote class="say kid"><b>Kuba</b>„Sešit už mi neberou. Ale když zvoní, pořád se trochu bojím.“</blockquote>
-<blockquote class="say"><b>Ředitelka</b>„Kuba má pořád strach. Dohled necháváme. Za dva týdny se s ním znovu sejdeme.“</blockquote></div></li>
-</ol>
-</section>
+<section class="is"><h2>Nejsme státní systém ani nástroj na trestání učitelů. Chceme školu bezpečnou pro děti i pedagogy.</h2></section>
 
-<section class="wrap clear" id="projekt">
-<h2>Co CEPO Campus je a co není</h2>
-<div class="two">
-<div><h3>Je</h3><ul data-i="M5 12.5l4.5 4.5L19 7.5">
-<li><span><strong>Nezávislý projekt ve vývoji.</strong> Usilujeme o dialog se školami, odborníky a veřejnými institucemi.</span></li>
-<li><span><strong>Férový ke všem.</strong> Vyjádřit se mají možnost všichni, kterých se situace týká.</span></li>
-<li><span><strong>Opatrný s citlivými údaji.</strong> Ochrana dětí i zaměstnanců patří mezi základní principy návrhu.</span></li></ul></div>
-<div><h3>Není</h3><ul data-i="M6 6l12 12M18 6L6 18">
-<li><span><strong>Státní systém.</strong> Nejsme úřad ani služba veřejné správy.</span></li>
-<li><span><strong>Nástroj na trestání učitelů.</strong> Cílem je bezpečné a spravedlivé řešení.</span></li>
-<li><span><strong>Místo, kde lze nahlásit problém.</strong> Tento web zatím žádná oznámení nepřijímá. <a href="#pomoc" style="color:#fff">Kam se obrátit</a></span></li></ul></div>
-</div>
-</section>
-
-<section class="wrap dan" id="dan">
-<div><h2>„Já si sednu, ale uvnitř pořád běžím.“</h2><p class="lead">Danovi je devět a má ADHD. To, co dospělí vnímají jako nepozornost, může být pro dítě úplně jiná zkušenost.</p><p>Pomůže mu domluvený signál. Když potřebuje vstát, položí tužku na kraj lavice, paní učitelka kývne a Dan se projde.</p></div>
-<div><div class="film"><video controls preload="none" playsinline poster="dan.jpg" aria-label="Film Uvnitř pořád běžím"><source src="dan.mp4" type="video/mp4"><track kind="captions" src="dan.vtt" srclang="cs" label="Čeština"></video><button class="play" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Přehrát Danův příběh, 3 min</button></div>
-<p class="note">Příběh je smyšlený a film vznikl s pomocí AI. ADHD se u každého dítěte může projevovat jinak.</p></div>
-</section>
-
-<section class="wrap join" id="zapojeni">
-<div><h2>Pomozte nám dostat změnu do škol</h2><p class="lead">CEPO Campus ještě vzniká. Hledáme lidi, kteří nám pomohou přetavit dobrý nápad v užitečný systém.</p><img src="collaboration.jpg" width="1536" height="1024" loading="lazy" alt="Tři dospělí spolu mluví u stolu s notebookem"></div>
-<form id="form" novalidate>
-<fieldset aria-describedby="err"><legend>Jak se chcete zapojit?</legend>
-<label class="role"><input type="radio" name="role" id="r-vyvoj" value="Zapojit se do vývoje"><span><b>Zapojit se do vývoje</b><span>Vývojáři, UX designéři, specialisté na bezpečnost nebo produkt.</span></span></label>
-<label class="role"><input type="radio" name="role" id="r-skoly" value="Otevřít dveře školám"><span><b>Otevřít dveře školám</b><span>Vedení škol, pedagogové a zřizovatelé se zájmem o budoucí pilot.</span></span></label>
-<label class="role"><input type="radio" name="role" id="r-instituce" value="Propojit vás s institucemi"><span><b>Propojit vás s institucemi</b><span>Kontakty na ministerstvo, inspekci nebo partnery.</span></span></label>
-<label class="role"><input type="radio" name="role" id="r-zkusenosti" value="Přispět zkušenostmi"><span><b>Přispět zkušenostmi</b><span>Rodiče, psychologové, právníci a další odborníci na školní prostředí.</span></span></label>
-<p class="err" id="err" role="alert"></p></fieldset>
-<label class="lab" for="msg">Co byste chtěli nabídnout? (nepovinné)</label>
-<textarea id="msg" maxlength="1600" aria-describedby="hint"></textarea>
-<p class="hint" id="hint">Neuvádějte prosím jména dětí, citlivé údaje ani konkrétní případy.</p>
-<div class="row"><button class="btn" type="submit">Otevřít zprávu v e-mailu</button><button class="btn ghost" type="button" id="copy">Zkopírovat text</button></div>
-<p class="ok" id="ok" role="status"></p>
-<p class="hint">Zprávu odešlete až ze svého e-mailu. Napsat můžete i přímo na <a href="mailto:artejsem@gmail.com">artejsem@gmail.com</a>.</p>
+<section class="write" id="napiste">
+<div><h2>Napište nám</h2><p>Projekt teprve vzniká. Hledáme školy, odborníky, rodiče i vývojáře, kteří se přidají.</p></div>
+<form id="form" action="/api/kontakt" method="post" novalidate>
+<label for="email">Váš e-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="msg">
+<label for="zprava">Zpráva</label><textarea id="zprava" name="zprava" maxlength="3000" required aria-describedby="msg tip"></textarea>
+<div class="trap" aria-hidden="true"><label for="web">Nevyplňujte</label><input id="web" name="web" tabindex="-1" autocomplete="off"></div>
+<button class="btn" type="submit">Odeslat</button>
+<p class="msg" id="msg" role="alert"></p>
+<p class="small" id="tip">Nepište prosím jména dětí ani konkrétní případy.</p>
 </form>
 </section>
-
-<section class="wrap faq" id="otazky">
-<h2>Na co se lidé ptají</h2>
-<div>
-<details open><summary>Jak se může zapojit naše škola?</summary><p>Chceme se školami spolupracovat na návrhu a budoucím pilotním ověření. Nejde o přihlášení do již běžícího pilotu. Nezávaznou nabídku pošlete přes <a href="#zapojeni">formulář výše</a>.</p></details>
-<details><summary>Co se stane s učitelem, na kterého přijde podnět?</summary><p>Podnět není důkazem viny. Učitel má mít možnost popsat situaci ze svého pohledu a skutečnosti se mají ověřit dřív, než se cokoli rozhodne.</p></details>
-<details><summary>Ukládá tento web údaje o konkrétních případech?</summary><p>Ne. Web není určen k ukládání ani odesílání osobních údajů z jednotlivých případů. Formulář jen připraví zprávu, kterou pošlete ze svého e-mailu.</p></details>
-</div>
-</section>
-
-<section class="wrap help" id="pomoc">
-<div><h2>Trápí tě něco ve škole?</h2><p class="lead">Tady to nahlásit nejde, ale nemusíš to řešit bez pomoci. Řekni to dospělému, kterému věříš, nebo zavolej.</p></div>
-<dl class="lines">
-<div><dt>Linka bezpečí pro děti</dt><dd><a href="tel:116111">116 111</a><br>Zdarma, ve dne i v noci</dd></div>
-<div><dt>Rodičovská linka</dt><dd><a href="tel:+420606021021">606 021 021</a><br>Pro rodiče a další dospělé</dd></div>
-</dl>
-</section>
 </main>
-
-<footer class="wrap"><div class="foot">
-<div><strong>CEPO Campus</strong><br>Centrální evidence profesní odpovědnosti<br>Nezávislý projekt ve vývoji<br><a href="mailto:artejsem@gmail.com">artejsem@gmail.com</a></div>
-<div><ul><li><a href="#pribeh">Jak to má fungovat</a></li><li><a href="#projekt">O projektu</a></li><li><a href="#otazky">Otázky</a></li><li><a href="#zapojeni">Zapojit se</a></li></ul><p class="credit">Fotografie jsou ilustrační. © CEPO Campus 2026</p></div>
-</div></footer>
-
+<footer>
+<strong>Trápí tě něco ve škole?<br>Linka bezpečí <a href="tel:116111">116 111</a>, zdarma a nonstop.</strong>
+<p class="small">Fotografie je ilustrační. © CEPO Campus 2026</p>
+</footer>
 <script>
 {
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const icon=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
-$$('.two ul').forEach(u=>u.querySelectorAll('li').forEach(l=>l.insertAdjacentHTML('afterbegin',icon(u.dataset.i))));
-$$('summary').forEach(s=>s.insertAdjacentHTML('beforeend',icon('M6 9l6 6 6-6')));
-
-const menu=$('.menu'),nav=$('#nav');
-const setMenu=open=>{nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.textContent=open?'Zavřít':'Menu'};
-menu.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
-nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
-
-const videos=$$('video');
+const videos=[...document.querySelectorAll('video')];
 videos.forEach(v=>{
-  const b=v.parentElement.querySelector('.play');
-  v.controls=false;
+  const b=document.createElement('button');
+  b.type='button';b.className='play';b.setAttribute('aria-label','Přehrát: '+v.getAttribute('aria-label'));
+  b.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 1v22l19-11z"/></svg>';
+  v.controls=false;v.after(b);
   b.addEventListener('click',()=>{v.play().catch(()=>{});v.focus()});
   v.addEventListener('play',()=>{b.hidden=true;v.controls=true;videos.forEach(w=>{if(w!==v)w.pause()})});
-  v.addEventListener('ended',()=>{b.hidden=false});
 });
 
-const MAIL='artejsem@gmail.com',form=$('#form'),err=$('#err'),ok=$('#ok');
-const compose=()=>{
-  const role=form.elements.role.value;ok.textContent='';
-  if(!role){err.textContent='Vyberte prosím jednu z možností.';$('#r-vyvoj').focus();return null}
-  err.textContent='';
-  const msg=$('#msg').value.trim();
-  return{subject:'Spolupráce s CEPO Campus: '+role,body:`Dobrý den,\n\nchci se zapojit do projektu CEPO Campus.\n\nOblast spolupráce: ${role}${msg?'\n\n'+msg:''}\n\nS pozdravem`};
-};
-form.addEventListener('change',()=>{err.textContent=''});
-form.addEventListener('submit',e=>{
-  e.preventDefault();const m=compose();if(!m)return;
-  location.href=`mailto:${MAIL}?subject=${encodeURIComponent(m.subject)}&body=${encodeURIComponent(m.body.replace(/\n/g,'\r\n'))}`;
-  ok.textContent=`Pokud se e-mail neotevřel, zkopírujte text a pošlete ho na ${MAIL}.`;
-});
-$('#copy').addEventListener('click',async()=>{
-  const m=compose();if(!m)return;
-  try{await navigator.clipboard.writeText(m.body);ok.textContent=`Text je zkopírovaný. Pošlete ho na ${MAIL}.`}
-  catch{ok.textContent=`Kopírování se nepovedlo. Napište nám prosím přímo na ${MAIL}.`}
+const form=document.querySelector('#form'),msg=document.querySelector('#msg'),btn=form.querySelector('.btn'),{email,zprava}=form.elements;
+const say=(text,bad)=>{msg.textContent=text;msg.classList.toggle('bad',!!bad)};
+const fail=(field,text)=>{field.setAttribute('aria-invalid','true');say(text,true);field.focus()};
+form.addEventListener('input',e=>{e.target.removeAttribute('aria-invalid');say('')});
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(btn.disabled)return;
+  if(!email.value.trim()||!email.validity.valid)return fail(email,'Zadejte prosím platný e-mail, ať vám můžeme odpovědět.');
+  if(!zprava.value.trim())return fail(zprava,'Napište nám prosím pár slov.');
+  btn.disabled=true;btn.textContent='Odesílám…';say('');
+  try{
+    const r=await fetch(form.action,{method:'POST',body:new FormData(form),signal:AbortSignal.timeout(15000)});
+    if(!r.ok)throw new Error(r.status);
+    const done=document.createElement('div');
+    done.className='done';done.tabIndex=-1;done.setAttribute('role','status');
+    done.innerHTML='<h3>Děkujeme, zpráva je odeslaná.</h3><p>Odpovíme na váš e-mail.</p>';
+    form.replaceWith(done);done.focus();
+  }catch{
+    btn.disabled=false;btn.textContent='Odeslat';
+    say('Zprávu se nepodařilo odeslat. Text zůstal vyplněný, zkuste to prosím znovu.',true);
+  }
 });
 }
 </script>
