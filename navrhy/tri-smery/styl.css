@@ -1,0 +1,80 @@
+@font-face{font-family:Figtree;src:url(../../figtree-latin-ext-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+100-130,U+132-151,U+154-17F,U+2C7,U+20AD,U+2113}
+@font-face{font-family:Figtree;src:url(../../figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--ink:#12294a;--blue:#0f4d8a;--soft:#4b6485;--pad:clamp(22px,6vw,110px)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;background:#eef4fa}
+body{font:430 clamp(1.06rem,1.25vw,1.25rem)/1.5 Figtree,system-ui,sans-serif;color:var(--ink);overflow-x:clip}
+h1,h2{font-weight:700;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;border:0}
+img{display:block}
+:focus-visible{outline:3px solid #6fb0ea;outline-offset:3px}
+[hidden]{display:none!important}
+.logo{position:fixed;z-index:9;left:var(--pad);top:18px;width:112px;height:auto}
+.pick{position:fixed;z-index:9;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:4px;background:#fff;border-radius:999px;padding:5px;box-shadow:0 2px 6px #0c244526,0 14px 34px #0c244538}
+.pick button{background:none;border-radius:999px;min-height:44px;padding:0 17px;font-weight:620;white-space:nowrap;font-size:1rem;transition:background .25s,color .25s}
+.pick button[aria-pressed=true]{background:var(--blue);color:#fff}
+.run{height:270vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.copy h1,.copy h2{font-size:clamp(2.55rem,5.4vw,5.6rem)}
+.copy p{margin-top:20px;max-width:30em}
+.after{padding:16vh var(--pad) 26vh;background:#eef4fa}
+.after p{font-size:clamp(1.6rem,3.3vw,3.4rem);line-height:1.18;letter-spacing:-.02em;font-weight:620;max-width:21em;text-wrap:pretty}
+.after button{margin-top:34px;background:var(--blue);color:#fff;border-radius:999px;min-height:52px;padding:0 26px;font-weight:620}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.view:not([hidden]) .copy:not(.b)>*{animation:up 1s cubic-bezier(.2,.7,.2,1) backwards}.view .copy>p{animation-delay:.18s!important}
+
+/* 1: fotka se rozdělí na tři karty */
+.v1 .stage{background:#eef4fa}
+.pan,.pan>i,.whole{position:absolute;inset:0}
+.whole{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.pan{will-change:clip-path}
+.tint{background:linear-gradient(95deg,#0b3a70f2 0,#0d437dd9 34%,#1f5c9680 62%,#3f7db51f 100%)}
+.own{position:absolute;object-fit:cover;opacity:0}
+.dusk{opacity:0;background:linear-gradient(#0b3a7000 var(--t),#0b3a70e8 var(--b),#0b3a70)}
+.cap{position:absolute;color:#fff;opacity:0}
+.cap h2{font-size:clamp(1.55rem,2.7vw,2.9rem)}.cap p{margin-top:6px;line-height:1.35}
+.v1 .copy h1{font-size:clamp(2.6rem,6.2vw,6.6rem)}
+.v1 .copy{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);width:min(46vw,780px);color:#fff}
+
+/* 2: lidé kolem dítěte */
+.v2 .stage{background:radial-gradient(60vw 60vw at 82% 30%,#cfe4f8,#cfe4f800 70%),radial-gradient(50vw 50vw at 0 100%,#dbeafa,#dbeafa00 70%),#f8fbfe}
+.v2 .copy{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);width:min(41vw,680px)}
+.v2 .copy h2{font-size:clamp(2.1rem,3.9vw,4.2rem)}
+.v2 .copy p{color:var(--soft)}
+.orbit{--s:min(46vw,76vh);position:absolute;right:calc(var(--pad)*.8);top:50%;width:var(--s);height:var(--s);margin-top:calc(var(--s)*-.5)}
+.orbit svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.r{fill:none;stroke:#8fb8de;stroke-opacity:.45;stroke-width:1.5}
+.links path{fill:none;stroke:#3d86c9;stroke-width:4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.kid,.orbit figure img{border-radius:50%;object-fit:cover;box-shadow:0 0 0 7px #fff,0 26px 60px #1b4f8447}
+.kid{position:absolute;left:28.5%;top:28.5%;width:43%;height:43%}
+.orbit figure{position:absolute;width:23%;left:38.5%;top:38.5%;text-align:center;will-change:transform}
+.orbit figure img{width:100%;height:auto;aspect-ratio:1}
+.orbit figcaption{display:inline-block;position:relative;margin-top:-10px;background:var(--blue);color:#fff;font-weight:620;font-size:clamp(.94rem,1.1vw,1.15rem);line-height:1;padding:9px 14px;border-radius:999px}
+.bubble{position:absolute;z-index:2;left:59%;top:15%;width:max-content;max-width:min(270px,48%);background:#fff;border-radius:22px 22px 22px 5px;padding:15px 19px;font-weight:650;font-size:clamp(1.08rem,1.5vw,1.5rem);line-height:1.22;box-shadow:0 18px 44px #1b4f8440;transform-origin:0 100%}
+
+/* 3: krajina za svítání */
+.v3 .stage{background:#a9c8e4}
+.sky,.shade,.lay{position:absolute;inset:0;width:100%;height:100%}
+.lay{overflow:visible;will-change:transform}
+.dawn{background:linear-gradient(#143c6e,#2f6aa3 38%,#8fbbe0 66%,#dbe9f5)}
+.dayl{background:linear-gradient(#a9d0f0,#d5e8f7 42%,#f5fafd 70%);opacity:0}
+.sun{position:absolute;left:50%;top:54%;width:120vh;height:120vh;margin:-60vh 0 0 -60vh;background:radial-gradient(circle,#fffaf0 0,#fff6e2cc 9%,#fff3d855 24%,#fff3d800 60%)}
+.shade{background:linear-gradient(#12386800 34%,#123868a6 72%,#0e2f59d9)}
+.w rect,.w path{fill:#ffedc2}
+.v3 .copy{position:absolute;left:0;right:0;top:15vh;padding:0 var(--pad);text-align:center;color:#fff}
+.v3 .copy h1,.v3 .copy h2{max-width:13em;margin:0 auto;font-size:clamp(2.55rem,5vw,5.2rem)}
+.v3 .copy p{margin:16px auto 0;max-width:33em}
+.v3 .b{color:var(--ink)}
+
+@media(max-aspect-ratio:95/100){
+.tint{background:linear-gradient(#0b3a7059 0,#0d437d4d 30%,#0b3a70d9 66%,#0b3a70fa)}
+.v1 .copy{top:auto;bottom:104px;transform:none;left:var(--pad);right:var(--pad);width:auto}
+.v2 .copy{top:88px;transform:none;left:var(--pad);right:var(--pad);width:auto}
+.v2 .copy h2{font-size:2.05rem}
+.v2 .copy p,.v1 .copy p{margin-top:12px}
+.orbit{--s:min(88vw,46svh);right:auto;left:50%;margin-left:calc(var(--s)*-.5);top:auto;bottom:92px}
+.orbit figure{width:25%;left:37.5%;top:37.5%}.bubble{left:54%;top:11%;max-width:44%;padding:12px 15px}
+.v3 .copy{top:92px}
+}
+@media(max-height:520px) and (min-aspect-ratio:95/100){.copy h1,.copy h2,.v2 .copy h2,.v3 .copy h1,.v3 .copy h2{font-size:9.5vh}.copy p{font-size:.95rem;margin-top:8px}.v3 .copy{top:12vh}.orbit{--s:74vh;margin-top:-42vh}.pick button{min-height:38px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
