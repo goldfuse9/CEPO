@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://cepocampus.cz/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://cepocampus.cz/sdileni.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://cepocampus.cz/film-kuba.jpg</video:thumbnail_loc>
+      <video:title>Modrý sešit</video:title>
+      <video:description>Krátký film o šikaně ve třídě. Příběh je smyšlený a film vznikl s pomocí AI.</video:description>
+      <video:content_loc>https://cepocampus.cz/kuba.mp4</video:content_loc>
+      <video:duration>180</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://cepocampus.cz/film-dan.jpg</video:thumbnail_loc>
+      <video:title>Uvnitř pořád běžím</video:title>
+      <video:description>Krátký film o dítěti s ADHD ve škole. Příběh je smyšlený a film vznikl s pomocí AI.</video:description>
+      <video:content_loc>https://cepocampus.cz/dan.mp4</video:content_loc>
+      <video:duration>180</video:duration>
+    </video:video>
+  </url>
+</urlset>

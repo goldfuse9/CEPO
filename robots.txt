@@ -1,0 +1,24 @@
+# CEPO Campus: web je otevřený vyhledávačům i asistentům s umělou inteligencí.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Vyhledávání a odpovědi AI
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: bingbot
+User-agent: SeznamBot
+Allow: /
+Disallow: /api/
+
+Sitemap: https://cepocampus.cz/sitemap.xml
