@@ -8,10 +8,7 @@
 /kresby/*
   Cache-Control: public, max-age=604800
 
-# starší návrhy a adresy pages.dev do vyhledávání nepatří
-/navrhy/*
-  X-Robots-Tag: noindex
-
+# adresy pages.dev do vyhledávání nepatří
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
 
