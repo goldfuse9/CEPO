@@ -1,0 +1,23 @@
+# CEPO Campus
+
+> CEPO (Centrální evidence profesní odpovědnosti) je nezávislá česká iniciativa pro bezpečnější školní prostředí: ochrana dětí, respekt k pedagogům a profesní odpovědnost. Není státním systémem, orgánem veřejné moci ani součástí MŠMT.
+
+CEPO Campus je pracovní nástroj pro školy: schránka důvěry, evidence případů s časovou osou, prevence a zpětná vazba školní komunity. Vývoj se dokončuje a projekt hledá školy pro pilot.
+
+Celostátní CEPO je zatím návrh nezávislého mechanismu pro posuzování závažných profesních pochybení, inspirovaný anglickým TRA. Je v přípravě.
+
+Filmy na webu jsou smyšlené příběhy a vznikly s pomocí AI. Web není anonymní ani krizovou službou; při bezprostředním ohrožení volejte 112.
+
+## Obsah
+
+- [Co řešíme](https://cepocampus.cz/#problemy): šikana mezi žáky, pedagog vůči žákovi, žák vůči pedagogovi
+- [Data a skutečnost](https://cepocampus.cz/#data): údaje OECD PISA a České školní inspekce s odkazy na zdroje
+- [Mapa ČR](https://cepocampus.cz/#index): řešené případy šikany na 1 000 žáků podle okresů, základní a střední školy, zdroj ČŠI 2023
+- [CEPO Campus](https://cepocampus.cz/#campus): nástroj pro školy
+- [Celostátní CEPO](https://cepocampus.cz/#cepo): návrh celostátního mechanismu
+- [Filmy a prevence](https://cepocampus.cz/#videa): dva krátké filmy a stručné rady
+- [Otázky](https://cepocampus.cz/#faq): časté otázky a odpovědi
+
+## Kontakt
+
+- [Instagram @projekt.cepo](https://www.instagram.com/projekt.cepo/)

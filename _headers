@@ -1,0 +1,19 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/*.woff2
+  Cache-Control: public, max-age=2592000
+
+/kresby/*
+  Cache-Control: public, max-age=604800
+
+# starší návrhy a adresy pages.dev do vyhledávání nepatří
+/navrhy/*
+  X-Robots-Tag: noindex
+
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
